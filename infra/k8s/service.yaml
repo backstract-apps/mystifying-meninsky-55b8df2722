@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: mystifying-meninsky-55b8df2722-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: mystifying-meninsky-55b8df2722
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
